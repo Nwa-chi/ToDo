@@ -133,6 +133,16 @@ body:has(#auth:not([hidden]))>#main{flex:1;display:flex;flex-direction:column;mi
 [data-theme=dark] .item[data-agenda-color=green]{--agenda-color:#7ddeaa}
 [data-theme=dark] .item[data-agenda-color=yellow]{--agenda-color:#ffd76a}
 .agenda-name{color:var(--agenda-color,var(--text))}
+.item.complete{
+ --agenda-color:#195887;
+ background:#e4f2ff;
+ border-color:#83b9e8;
+}
+[data-theme=dark] .item.complete{
+ --agenda-color:#b9e0ff;
+ background:#233a53;
+ border-color:#76add9;
+}
 .item[data-agenda-color=red] .agenda-label{font-weight:900}
 .item[data-agenda-color=red] .agenda-arrow{
  --arrow-head:9px;
