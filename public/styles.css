@@ -17,7 +17,7 @@ dialog{border:1px solid var(--line);border-radius:18px;padding:28px;max-height:9
 .help-steps{padding-left:24px}.help-steps li{margin:16px 0}#install-dialog p,#about-dialog p{color:var(--muted);font-size:.95rem}#about-dialog h3{font-size:1rem}.offline-page{max-width:500px;margin:12vh auto;padding:24px;text-align:center}.offline-page img{border-radius:22px;margin-bottom:24px}.offline-page h1{margin-bottom:16px}.offline-page .primary{display:inline-block;text-decoration:none;margin:14px 0 24px}
 .primary:hover:not(:disabled){filter:brightness(1.06);box-shadow:0 5px 16px #4f46e526}.secondary:hover:not(:disabled){border-color:var(--accent)}.item:hover{border-color:color-mix(in srgb,var(--accent) 30%,var(--line))}.item input[type=checkbox]{min-height:24px;min-width:24px}.link,.icon-button{min-height:44px}.summary{background:linear-gradient(110deg,var(--surface),var(--tint))}#sync-status{margin-left:auto;margin-right:16px}#empty-action{margin-top:12px}
 @media(min-width:801px){.sidebar-bottom .app-links{gap:12px}}
-@media(max-width:800px){.story-benefits{display:none}.sidebar-bottom{flex-wrap:wrap}.sidebar-bottom .app-links{flex-basis:100%;justify-content:flex-start;gap:20px;border-top:1px solid var(--line);padding-top:5px}.app-links .version{margin-left:auto}.auth-box{width:min(100%,480px)}.auth-story h1{max-width:none}.content{padding-bottom:calc(24px + env(safe-area-inset-bottom))}#sync-status{margin-right:12px;font-size:.75rem}}
+@media(max-width:800px){.story-benefits{display:none}.sidebar-bottom{flex-wrap:wrap}.sidebar-bottom .app-links{flex-basis:100%;justify-content:flex-start;gap:20px;border-top:1px solid var(--line);padding-top:5px}.app-links .version{margin-left:auto}.auth-box{width:min(100%,480px)}.auth-story h1{max-width:none}.content{padding-bottom:24px}#sync-status{margin-right:12px;font-size:.75rem}}
 @media(prefers-reduced-motion:no-preference){button{transition:background .15s,box-shadow .15s}.item{animation:arrive .2s ease-out}@keyframes arrive{from{opacity:.5;transform:translateY(3px)}to{opacity:1;transform:none}}}
 
 /* Clear labels and fewer steps for everyday planning. */
@@ -33,7 +33,7 @@ dialog{border:1px solid var(--line);border-radius:18px;padding:28px;max-height:9
 .page-header{margin-bottom:20px}.page-header>div{flex:1;min-width:0}.page-header h1{font-size:1.75rem}.summary{padding:18px 22px}.summary .eyebrow{margin-bottom:8px}.summary h2{font-size:1.15rem}.summary p{font-size:.875rem}.progress-box{flex-shrink:0}
 .controls{margin:18px 0;align-items:start;gap:12px}.controls .search-label{flex:1;min-width:0}.filter-disclosure{position:relative;margin-top:25px}.filter-disclosure summary{cursor:pointer;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:10px 14px;font-size:.875rem;min-height:44px}.filter-options{position:absolute;right:0;top:52px;width:min(440px,calc(100vw - 40px));padding:18px;display:grid;grid-template-columns:1fr 1fr;gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 36px #0002;z-index:10}.filter-options label{min-width:0}.list-footer{margin-top:12px}.empty{padding:30px 15px}
 #open-menu{display:none}.drawer-nav{display:grid;gap:5px;margin-top:20px}.drawer-nav button{background:none;border:0;text-align:left;padding:12px;border-radius:10px;min-height:44px}.drawer-nav button:hover{background:var(--tint)}.drawer-nav hr{width:100%;border:0;border-top:1px solid var(--line)}.menu-panel{margin:0;max-height:100dvh;height:100dvh;width:min(300px,85vw);border-radius:0 18px 18px 0;padding:24px}.account-value{font-size:1rem;overflow-wrap:anywhere;margin:12px 0}
-@media(max-width:800px){.workspace{display:block}.workspace>.sidebar{display:none}#open-menu{display:block;padding:8px 12px;font-size:1.2rem}.content{padding:16px 14px calc(16px + env(safe-area-inset-bottom))}.page-header{gap:10px;margin-bottom:16px}.page-header p{font-size:.75rem}.page-header h1{font-size:1.35rem}.page-header .primary{white-space:nowrap}.summary{padding:16px}.controls .search-label{flex-basis:0}.filter-options{grid-template-columns:1fr 1fr}.summary .progress-box{width:64px}.progress-box strong{font-size:1.5rem}#sync-status{margin-right:8px}.list-heading{gap:6px}.list-heading h2{font-size:1rem}.due-banner{padding:12px}.due-banner>div{flex-basis:100%}}
+@media(max-width:800px){.workspace{display:block}.workspace>.sidebar{display:none}#open-menu{display:block;padding:8px 12px;font-size:1.2rem}.content{padding:16px 14px 16px}.page-header{gap:10px;margin-bottom:16px}.page-header p{font-size:.75rem}.page-header h1{font-size:1.35rem}.page-header .primary{white-space:nowrap}.summary{padding:16px}.controls .search-label{flex-basis:0}.filter-options{grid-template-columns:1fr 1fr}.summary .progress-box{width:64px}.progress-box strong{font-size:1.5rem}#sync-status{margin-right:8px}.list-heading{gap:6px}.list-heading h2{font-size:1rem}.due-banner{padding:12px}.due-banner>div{flex-basis:100%}}
 @media(max-width:360px){.page-header p{display:none}.page-header .primary{font-size:.8rem;padding:10px 8px}.filter-disclosure summary{padding:10px}.summary p{font-size:.8rem}}
 
 /* Minimal icon rail inspired by the supplied reference. */
@@ -42,18 +42,31 @@ dialog{border:1px solid var(--line);border-radius:18px;padding:28px;max-height:9
 @media(max-height:720px){.workspace>.icon-rail{gap:8px;padding-top:10px;padding-bottom:10px}.icon-rail nav,.icon-rail .account-nav{gap:3px}.icon-rail .brand{margin-bottom:0}.icon-rail .account-nav{padding-top:8px}}
 
 /* Keep all rail actions reachable on small and landscape screens. */
-.workspace>.icon-rail{min-height:0;overscroll-behavior:contain;touch-action:pan-y}.icon-rail .rail-shortcuts,.icon-rail #navigation,.icon-rail .account-nav{overflow:visible}.icon-rail .rail-button{touch-action:manipulation;flex-shrink:0}.rail-button>*{pointer-events:none}.icon-rail .account-nav{flex-shrink:0}.content{min-height:0}.workspace{min-width:0}
+.workspace>.icon-rail{position:relative;min-height:0;overscroll-behavior:none;touch-action:pan-y pinch-zoom}.icon-rail .rail-shortcuts,.icon-rail #navigation,.icon-rail .account-nav{overflow:visible}.icon-rail .rail-button{touch-action:manipulation;flex-shrink:0}.rail-button>*{pointer-events:none}.icon-rail .account-nav{flex-shrink:0}.content{min-height:0}.workspace{min-width:0}
 
 #workspace #open-menu{display:block!important;min-width:44px;min-height:44px}.workspace.sidebar-collapsed{grid-template-columns:minmax(0,1fr)}.icon-rail #close-sidebar{display:grid;place-items:center;width:100%;min-height:44px;border:0;border-radius:10px;background:transparent;color:#d8dae5}.icon-rail #close-sidebar:hover{background:#252631}.invitation-badge{display:inline-block;min-width:18px;padding:1px 5px;margin-left:5px;border-radius:10px;background:var(--accent);color:var(--surface);font-size:.75rem}.invitation-card{padding:18px 0;border-top:1px solid var(--line)}.invitation-card h3,.invitation-card p{overflow-wrap:anywhere}.invitation-card h3{margin:0 0 8px;font-size:1rem}.invitation-card p{margin:0 0 8px;font-size:.875rem}.page-header{flex-wrap:wrap}
 
 .search-panel{width:min(360px,95vw)}.search-panel .controls{display:grid;grid-template-columns:1fr;margin:20px 0}.search-panel .filter-disclosure{margin:0}.search-panel .filter-options{position:static;width:100%;display:grid;grid-template-columns:1fr;box-shadow:none;border:0;padding:16px 0}.search-panel .controls label{min-width:0}.search-panel #reset-filters{margin:0 0 14px}
 
-/* Fit the workspace to the available viewport, including status banners. */
-body:has(#workspace:not([hidden])){height:100dvh;display:flex;flex-direction:column;overflow:hidden}
-body:has(#workspace:not([hidden]))>#main{flex:1;min-height:0;min-width:0}
-body:has(#workspace:not([hidden]))>#connection,body:has(#workspace:not([hidden]))>#notice{flex-shrink:0}
-#main>.workspace{height:100%;width:100%;min-width:0}
-.content{overflow-x:hidden;overflow-y:auto}
+/* Bound the app frame and let its panels scroll independently. */
+html:has(#main>.workspace),body:has(#main>.workspace){
+  height:100%;
+  overflow:hidden;
+  overscroll-behavior:none;
+}
+body:has(#main>.workspace){
+  height:100dvh;
+  display:flex;
+  flex-direction:column;
+  padding:var(--safe-area-inset-top,env(safe-area-inset-top))
+    var(--safe-area-inset-right,env(safe-area-inset-right))
+    var(--safe-area-inset-bottom,env(safe-area-inset-bottom))
+    var(--safe-area-inset-left,env(safe-area-inset-left));
+}
+body:has(#main>.workspace)>#main{flex:1;min-height:0;min-width:0}
+body:has(#main>.workspace)>#connection,body:has(#main>.workspace)>#notice{flex-shrink:0}
+#main>.workspace{height:100%;width:100%;min-width:0;grid-template-rows:minmax(0,1fr)}
+.content{overflow-x:hidden;overflow-y:auto;overscroll-behavior:none;touch-action:pan-y pinch-zoom}
 .page-header,.summary,.list-heading,.list-footer,.dialog-heading,.dialog-actions{min-width:0}
 .summary>div:first-child,.list-heading>h2,.item>div{min-width:0}
 .page-header h1,.summary h2,.summary p,.chip,.dialog-heading h2,#sync-status{overflow-wrap:anywhere}
@@ -66,7 +79,7 @@ body:has(#workspace:not([hidden]))>#connection,body:has(#workspace:not([hidden])
 .dialog-actions>button{max-width:100%;white-space:normal}
 .dialog-heading h2{min-width:0}
 .dialog-heading .icon-button{flex-shrink:0}
-dialog{overflow-x:hidden;overflow-y:auto}
+dialog{overflow-x:hidden;overflow-y:auto;overscroll-behavior:none}
 .form-row{grid-template-columns:repeat(2,minmax(0,1fr))}
 #toast{width:max-content;overflow-wrap:anywhere}
 #toast>span{min-width:0}
@@ -93,10 +106,16 @@ dialog{overflow-x:hidden;overflow-y:auto}
  .auth-box .app-links{gap:10px}
 }
 
-/* Status and update banners take space rather than extending a full-height sign-in page. */
-body:has(#auth:not([hidden])){min-height:100dvh;display:flex;flex-direction:column}
-body:has(#auth:not([hidden]))>#main{flex:1;display:flex;flex-direction:column;min-width:0}
-#main>.auth-layout{flex:1;min-height:0}
+/* Keep the sign-in form reachable on short screens and with the keyboard open. */
+body:has(#auth:not([hidden]))>#main{
+  display:flex;
+  flex-direction:column;
+  overflow-x:hidden;
+  overflow-y:auto;
+  overscroll-behavior:none;
+  touch-action:pan-y pinch-zoom;
+}
+#main>.auth-layout{flex:1 0 auto;min-height:100%}
 .auth-layout>.auth-story{min-height:0}
 
 /* Header actions */
@@ -183,7 +202,7 @@ body:has(#auth:not([hidden]))>#main{flex:1;display:flex;flex-direction:column;mi
 .plan-reminders p{margin:0}
 .plan-reminders button{justify-self:start}
 
-#settings-panel{width:min(480px,calc(100% - 24px));padding:clamp(12px,4vw,22px);overscroll-behavior:contain}
+#settings-panel{width:min(480px,calc(100% - 24px));padding:clamp(12px,4vw,22px)}
 .settings-header{gap:8px;margin-bottom:14px;min-height:44px}
 .settings-header h2{font-size:1.35rem;line-height:1.25;flex:1;margin-left:4px}
 .settings-header h2:focus{outline:none}
